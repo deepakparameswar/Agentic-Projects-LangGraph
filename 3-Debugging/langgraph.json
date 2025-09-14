@@ -1,0 +1,7 @@
+{
+    "dependencies":["."],
+    "graphs": {
+        "grok_agent":"./grok_agent.py:agent"
+    },
+    "env":"../.env"
+}

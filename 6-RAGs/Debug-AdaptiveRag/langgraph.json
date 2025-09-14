@@ -1,0 +1,7 @@
+{
+    "dependencies":["."],
+    "graphs": {
+        "grok_agent":"./adaptiveRag.py:agent"
+    },
+    "env":"../.env"
+}
